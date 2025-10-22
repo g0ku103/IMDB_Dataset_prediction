@@ -37,17 +37,33 @@ To build a text classification model that understands movie review sentiments an
 ---
 
 ## 📈 Model Performance
+Logistic Regression
 
 | Metric | Score |
 |--------|-------|
-| Accuracy | 0.89 |
-| Precision | 0.88 |
-| Recall | 0.89 |
-| F1-Score | 0.88 |
+| Accuracy | 0.8962 |
+| Precision |  0.90  |
+| Recall | 0.90 |
+| F1-Score | 0.90 |
 
-*(Example results — update with your actual values)*
+Naive Bayes
 
----
+| Metric | Score |
+|--------|-------|
+| Accuracy | 0.8662 |
+| Precision |  0.87  |
+| Recall | 0.87 |
+| F1-Score | 0.87 |
 
-## 🧮 Libraries Used
+SVM
+
+| Metric | Score |
+|--------|-------|
+| Accuracy | 0.8958 |
+| Precision |  0.90  |
+| Recall | 0.90 |
+| F1-Score | 0.90 |
+
+
+
 
